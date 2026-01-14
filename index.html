@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Invitación de Boda | Jaime & Abigail</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <section id="cover">
+        <div class="cover-content">
+            <h2 class="script-font">Bienvenidos a la boda de</h2>
+            <h1>Jaime & Abigail</h1>
+            <p>Haz clic para descubrir los detalles</p>
+            <button id="openInvitation">ABRIR INVITACIÓN</button>
+        </div>
+    </section>
+
+    <main id="invitation" class="hidden">
+    
+    <button id="muteBtn" class="mute-float playing">
+    <img src="assets/musica-animada.gif" alt="Sonido">
+</button>
+
+    <section class="section-card fade-in">
+        <div class="photo-frame">
+            <img src="assets/foto-pareja.jpg" alt="Jaime y Abigail">
+        </div>
+        <h2 class="names">Jaime & Abigail</h2>
+        <blockquote class="bible-verse">
+            "Por encima de todo, vístanse de amor, que es el vínculo perfecto."
+            <span>Colosenses 3:14</span>
+        </blockquote>
+    </section>
+
+    <section class="section-card timer-bg fade-in">
+        <h3 class="title-gold">Faltan tan solo...</h3>
+        <div id="countdown" class="timer-grid">
+            <div><span id="days">00</span><p>Días</p></div>
+            <div><span id="hours">00</span><p>Hs</p></div>
+            <div><span id="minutes">00</span><p>Min</p></div>
+            <div><span id="seconds">00</span><p>Seg</p></div>
+        </div>
+        <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Boda+Jaime+y+Abigail&dates=20260720T180000Z/20260721T020000Z&details=Acompáñanos+en+este+día+especial." 
+           target="_blank" class="btn-calendar">
+           📅 AGREGAR A GOOGLE CALENDAR
+        </a>
+    </section>
+
+    <section class="section-card fade-in">
+        <p class="intro-text">Con la bendición de Dios y de nuestros padres:</p>
+        <div class="parents-grid">
+            <div class="parents-group">
+                <h4>Padres de la Novia</h4>
+                <p>Nombre del Padre</p>
+                <p>Nombre de la Madre</p>
+            </div>
+            <div class="parents-group">
+                <h4>Padres del Novio</h4>
+                <p>Nombre del Padre</p>
+                <p>Nombre de la Madre</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-card places-grid fade-in">
+        <div class="place-item">
+            <div class="icon">⛪</div>
+            <h3>Ceremonia Religiosa</h3>
+            <p><strong>Parroquia Santa María</strong></p>
+            <p>18:00 Horas</p>
+            <a href="https://maps.google.com/?q=TU_UBICACION" target="_blank" class="btn-maps">VER UBICACIÓN</a>
+        </div>
+        <div class="place-item">
+            <div class="icon">🥂</div>
+            <h3>Recepción Social</h3>
+            <p><strong>Salón de Eventos Royal</strong></p>
+            <p>20:30 Horas</p>
+            <a href="https://maps.google.com/?q=TU_UBICACION" target="_blank" class="btn-maps">VER UBICACIÓN</a>
+        </div>
+    </section>
+</main>
+
+    <audio id="backgroundMusic" loop>
+        <source src="assets/musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
